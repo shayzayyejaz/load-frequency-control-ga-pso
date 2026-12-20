@@ -5,7 +5,7 @@ MATLAB/Simulink models from my undergraduate research at GIKI on **load frequenc
 ## Publications
 
 1. **S. Ejaz**, M. Ayaz, D.-e-Z. Baig, M. Dawood, M. A. Ul Haq and L. Rathi, "Impact of Load Variations on the Stability of GA-Optimized PID Controllers in Isolated Power Systems," *2024 19th International Conference on Emerging Technologies (ICET)*, Topi, Pakistan, 2024, pp. 1–6. [doi:10.1109/ICET63392.2024.10935190](https://doi.org/10.1109/ICET63392.2024.10935190)
-2. M. Ayaz, D.-e-Z. Baig, S. M. H. Rizvi, **S. Ejaz**, M. A. Ul Haq and L. Rathi, "Advanced Power System Optimization: Evaluation of Automatic Generation Control Techniques in Two-Area Networks," *2024 21st International Bhurban Conference on Applied Sciences and Technology (IBCAST)*, Islamabad, Pakistan, 2024. [doi:10.1109/IBCAST61650.2024.10876970](https://doi.org/10.1109/IBCAST61650.2024.10876970)
+2. M. Ayaz, D.-e-Z. Baig, S. M. H. Rizvi, **S. Ejaz**, M. A. Ul Haq and L. Rathi, "Advanced Power System Optimization: Evaluation of Automatic Generation Control Techniques in Two-Area Networks," *2024 21st International Bhurban Conference on Applied Sciences and Technology (IBCAST)*, 2024. [doi:10.1109/IBCAST61650.2024.10876970](https://doi.org/10.1109/IBCAST61650.2024.10876970)
 
 All my publications: [Google Scholar](https://scholar.google.com/citations?hl=en&user=Xa-961MAAAAJ)
 
